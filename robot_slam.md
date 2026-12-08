@@ -1,5 +1,6 @@
 # Robot SLAM
 
+<img src="content/slam_toolbox_demo.gif" width="1000" alt="drawing" />
 
 ## Оглавление
 - [Настройка SLAM](#настройка-slam)
